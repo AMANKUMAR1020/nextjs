@@ -1,0 +1,12 @@
+'use client'
+import Link from 'next/link'
+ 
+export default function AboutNotFound() {
+  return (
+    <div>
+      <h2>About Not Found</h2>
+      <p>Could not find requested resource</p>
+      <Link href="/">Return Home</Link>
+    </div>
+  )
+}

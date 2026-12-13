@@ -1,0 +1,13 @@
+.nav-manu{
+    padding: 2px;
+    margin: 2px;
+    display: flex;
+}
+.nav-menu ul {
+    font-weight: 700;
+  }
+  
+.nav-menu ul:ul {
+background-color: rgb(66, 102, 221);
+}
+  

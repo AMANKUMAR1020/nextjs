@@ -1,0 +1,25 @@
+.box{
+    display: grid;
+    justify-content: normal;
+}
+
+.input{
+    display: block;
+    margin: 2px;
+    width: auto;
+    height: 3rem;
+    border: 1px solid blue;
+    border-radius: 7px;
+}
+
+button{
+    display: block;
+    margin: 2px;
+    width: auto;
+    height: 3rem;
+    border: 1px solid blue;
+    border-radius: 7px;}
+
+button:hover{
+    border-color: cadetblue;   
+}
